@@ -1,0 +1,17 @@
+{
+  "name": "@lightwork/extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@lightwork/shared": "*"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.2.2",
+    "esbuild": "^0.28.1"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "lightwork",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Semi-automated job application assistant: local dashboard + tracker + Chrome autofill extension",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,dashboard -c blue,magenta \"npm:dev:server\" \"npm:dev:dashboard\"",
+    "dev:server": "npm run dev --workspace @lightwork/server",
+    "dev:dashboard": "npm run dev --workspace @lightwork/dashboard",
+    "build:extension": "npm run build --workspace @lightwork/extension",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.4",
+    "typescript": "^7.0.2"
+  }
+}

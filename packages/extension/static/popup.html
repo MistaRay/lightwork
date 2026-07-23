@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        width: 260px;
+        margin: 0;
+        padding: 14px;
+        font-family: "Segoe UI", system-ui, sans-serif;
+        background: #0e1116;
+        color: #e6e8eb;
+      }
+      h1 {
+        font-size: 15px;
+        margin: 0 0 12px;
+      }
+      h1 span {
+        color: #f5b83d;
+      }
+      button {
+        display: block;
+        width: 100%;
+        margin-bottom: 8px;
+        padding: 9px 12px;
+        font: inherit;
+        border-radius: 8px;
+        border: 1px solid #2b3138;
+        background: #161b22;
+        color: #e6e8eb;
+        cursor: pointer;
+      }
+      button:hover {
+        border-color: #9aa4b2;
+      }
+      #fill {
+        background: #f5b83d;
+        border-color: #f5b83d;
+        color: #14100a;
+        font-weight: 600;
+      }
+      #status {
+        min-height: 18px;
+        font-size: 13px;
+        color: #9aa4b2;
+        margin: 6px 0 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1><span>⚡</span> Lightwork</h1>
+    <button id="fill">Autofill this page</button>
+    <button id="track">Track this application</button>
+    <p id="status"></p>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

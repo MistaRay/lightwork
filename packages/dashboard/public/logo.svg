@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- LinkedIn-style badge -->
+  <rect x="24" y="24" width="80" height="80" rx="14" fill="#0A66C2"/>
+  <!-- "i" -->
+  <circle cx="46" cy="46" r="6.5" fill="#fff"/>
+  <rect x="40" y="57" width="13" height="33" fill="#fff"/>
+  <!-- "n" -->
+  <path fill="#fff" d="M60 57h12.5v4.5c2.5-3.5 6.5-5.5 11-5.5 8.5 0 12.5 5 12.5 14v20h-13V72c0-4-1.5-6.5-5-6.5-3.8 0-5.5 2.7-5.5 6.5v18H60Z"/>
+  <!-- Red prohibition sign -->
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#E02424" stroke-width="11"/>
+  <line x1="24.4" y1="24.4" x2="103.6" y2="103.6" stroke="#E02424" stroke-width="11" stroke-linecap="round"/>
+</svg>

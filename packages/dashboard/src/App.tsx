@@ -14,7 +14,7 @@ export default function App() {
     <div className="app">
       <header>
         <h1>
-          <span className="logo">⚡</span> Lightwork
+          <img className="logo" src="/logo.svg" alt="" /> Lightwork
         </h1>
         <nav>
           {tabs.map((t) => (

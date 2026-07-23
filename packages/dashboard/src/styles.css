@@ -44,7 +44,9 @@ h1 {
 }
 
 .logo {
-  color: var(--accent);
+  width: 26px;
+  height: 26px;
+  vertical-align: -5px;
 }
 
 nav {
